@@ -1,2 +1,27 @@
 Screenshot #1 Description:
-  Screenshot 1 just shows the DC01 () and CLIENT01 () in the VirtualBox environment.
+  Screenshot 1 shows the DC01 (Domain Controller) and CLIENT01 (example workstation) in the VirtualBox environment.
+
+Configuration Screenshot #2 Description:
+  Screenshot 2 shows the installed AD DS and DNS roles in the Windows Server dashboard. 
+
+Configuration Screenshot #3 Description:
+  Screenshot 3 shows the results of me running ipconfig /all and the resulting IPv4 and DNS settings.
+
+Configuration Screenshot #4 Description:
+  Screenshot 4 shows the Organizational Units that I added (Domain Controllers, Disabled Accounts, Security Groups, Workstations, and Employees). The Employee OU is broken down by department (IT, Finance, Sales, Marketing, and HR).
+  Each department OU contains two employees at the moment of the screenshot.
+
+Configuration Screenshot #5 Description:
+  The screenshots 5.1-5.5 all show the original 10 employees and their corresponding departments. 
+
+Configuration Screenshot #6 Description:
+  Screenshot 6 shows the security groups broken down by department OU.
+
+Configuration Screenshot #7 Description:
+  Screenshot 7 shows the membership of the finance security group. 
+
+Configuration Screenshot #8 Description:
+
+Configuration Screenshot #9 Description:
+
+Configuration Screenshot #10 Description:

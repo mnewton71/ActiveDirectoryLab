@@ -21,7 +21,10 @@ Configuration Screenshot #7 Description:
   Screenshot 7 shows the membership of the finance security group. 
 
 Configuration Screenshot #8 Description:
+  Screenshot 8 shows an Active Directory-integrated DNS on DC01.
 
 Configuration Screenshot #9 Description:
+  Screenshot 9 shows that CLIENT01 has been named and added to the domain.
 
 Configuration Screenshot #10 Description:
+  Screenshot 10 shows John Smith logged into CLIENT01 successfully via the DC01 logon server. 
